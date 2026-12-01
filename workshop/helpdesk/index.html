@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispatch help center</title>
+<link rel="stylesheet" href="/.workshop/desk.css">
+<main>
+    <h1>Dispatch help center</h1>
+    <p>Search the local warehouse and billing guide.</p>
+    <label>Search articles <input id="query" placeholder="Try shipmnt"></label>
+    <label>Category <select id="category">
+            <option value="all">All</option>
+            <option value="shipping">Shipping</option>
+            <option value="billing">Billing</option>
+        </select></label>
+    <p id="status" role="status"></p>
+    <section id="results" aria-label="Results"></section>
+</main>
+<script src="./app.mjs" type="module"></script>
+
+</html>

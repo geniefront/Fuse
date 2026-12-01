@@ -20,3 +20,4 @@ docs/.vitepress/cache
 .cache
 drafts/
 .plans/
+.workshop
